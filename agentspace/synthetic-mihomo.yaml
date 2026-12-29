@@ -1,0 +1,20 @@
+mode: rule
+allow-lan: false
+ipv6: false
+log-level: warning
+dns:
+  enable: true
+  ipv6: false
+  nameserver:
+    - udp://192.0.2.2:1053
+tun:
+  enable: true
+  device: mihomo
+  stack: gvisor
+  auto-route: false
+  auto-detect-interface: false
+  dns-hijack:
+    - any:53
+rules:
+  - IP-CIDR,192.0.2.2/32,DIRECT,no-resolve
+  - MATCH,REJECT

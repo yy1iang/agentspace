@@ -1,0 +1,3 @@
+rules:
+  - IP-CIDR,192.0.2.2/32,DIRECT,no-resolve
+  - MATCH,REJECT
